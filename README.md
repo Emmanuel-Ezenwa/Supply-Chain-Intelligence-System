@@ -7,11 +7,11 @@ The need for this system cannot be undermined, as it is known that being on trac
 
 # System Architecture
 
-## ⚙️ Features
+##  Features
 
 This system is designed as a multi-agent AI-powered decision support system for supply chain intelligence.
 
-### 🔍 Demand Analyst Agent
+###  Demand Analyst Agent
 - Identifies high-demand regions and product categories
 - Analyses demand trends over time
 - Generates automated insights from data
@@ -35,7 +35,7 @@ This system is designed as a multi-agent AI-powered decision support system for 
 - Combines data analysis, rule-based logic, and system design
 - Transforms raw data into actionable business decisions
 
-## 📊 Dataset
+##  Dataset
 
 This project uses the Superstore Sales Dataset, a real-world retail dataset commonly used for supply chain and business analytics.
 
